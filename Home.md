@@ -1,1 +1,1 @@
-https://juliano-matos.github.io/Move.it/
+https://moveit369-juliano-matos.vercel.app/
